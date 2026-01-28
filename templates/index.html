@@ -1,0 +1,174 @@
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>AI Travel Planer</title>-->
+<!--</head>-->
+<!--<body>-->
+<!--<h2>AI Travel Planner</h2>-->
+<!--<br>-->
+
+<!--<form method="post">-->
+<!--    <label>Enter your City</label>-->
+<!--    <br>-->
+<!--    <input type="text" name="inp1">-->
+<!--    <br><br>-->
+<!--    <label>Enter your Budget</label>-->
+<!--    <br>-->
+<!--    <input type="number" name="inp2">-->
+<!--    <br><br>-->
+<!--    <label>Enter number of days:</label>-->
+<!--    <br>-->
+<!--    <input type="number" name="inp3">-->
+<!--    <br><br>-->
+<!--    <label>Select Your interest:</label>-->
+<!--    <br>-->
+<!--    <select name="inp4" id="">-->
+<!--        <option value="">None</option>-->
+<!--        <option value="Trek">Trek</option>-->
+<!--        <option value="Acitivity">Activity</option>-->
+<!--        <option value="club">club</option>-->
+<!--        <option value="water ride">water ride</option>-->
+<!--        <option value=""></option>-->
+<!--    </select>-->
+<!--    <br><br>-->
+<!--    <input type="submit">-->
+
+<!--</form>-->
+<!--</body>-->
+<!--</html>-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Travel Planer</title>
+
+    <style>
+        /* Reset & base styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Card container */
+        form {
+            background: #ffffff;
+            padding: 30px 35px;
+            width: 100%;
+            max-width: 420px;
+            border-radius: 12px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Heading */
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        /* Labels */
+        label {
+            font-size: 14px;
+            font-weight: 600;
+            color: #555;
+        }
+
+        /* Inputs & select */
+        input[type="text"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        /* Focus effect */
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2);
+        }
+
+        /* Submit button */
+        input[type="submit"] {
+            width: 100%;
+            margin-top: 10px;
+            padding: 12px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        /* Button hover */
+        input[type="submit"]:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Spacing tweak */
+        br {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>AI Travel Planner</h2>
+<br>
+
+<form method="post">
+    <label>Enter your City</label>
+    <br>
+    <input type="text" name="inp1">
+    <br><br>
+
+    <label>Enter your Budget</label>
+    <br>
+    <input type="number" name="inp2">
+    <br><br>
+
+    <label>Enter number of days:</label>
+    <br>
+    <input type="number" name="inp3">
+    <br><br>
+
+    <label>Select Your interest:</label>
+    <br>
+    <select name="inp4" id="">
+        <option value="">None</option>
+        <option value="Trek">Trek</option>
+        <option value="Acitivity">Activity</option>
+        <option value="club">club</option>
+        <option value="water ride">water ride</option>
+        <option value=""></option>
+    </select>
+    <br><br>
+
+    <input type="submit">
+</form>
+
+</body>
+</html>
